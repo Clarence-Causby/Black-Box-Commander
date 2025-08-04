@@ -1,4 +1,77 @@
-html {
-  height: 100%;
-  width: 100%;
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0d0d0d;
+  font-family: 'Courier New', Courier, monospace;
+  color: #00ffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+#boot-screen {
+  border: 2px solid #00ffff;
+  padding: 20px 40px;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  animation: flicker 1s infinite alternate;
+}
+
+.boot-text {
+  text-align: center;
+}
+
+.container.hidden {
+  display: none;
+}
+
+.container {
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 20px;
+  text-shadow: 0 0 8px #00ffff;
+}
+
+.console {
+  background-color: #000000;
+  border: 2px solid #00ffff;
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  width: 600px;
+  max-width: 90%;
+  box-shadow: 0 0 15px #00ffff;
+}
+
+.prompt {
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+input[type="text"] {
+  flex-grow: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+.output-area {
+  margin-top: 20px;
+  width: 600px;
+  max-width: 90%;
+  text-align: left;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+@keyframes flicker {
+  0% { opacity: 1; }
+  100% { opacity: 0.7; }
 }

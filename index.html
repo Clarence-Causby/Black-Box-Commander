@@ -1,16 +1,25 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width">
-  <title>replit</title>
-  <link href="style.css" rel="stylesheet" type="text/css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Black Box Commander</title>
+    <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
-  Hello world
-  <script src="script.js"></script>
-</body>
+    <div id="boot-screen" class="fade-in">
+        <div class="boot-text">Initializing Black Box Commander...</div>
+    </div>
 
+    <div class="container hidden">
+        <h1 class="title">BLACK BOX COMMANDER</h1>
+        <div class="console">
+            <span class="prompt">&gt;</span>
+            <input type="text" id="commandInput" placeholder="Enter your command..." autocomplete="off" autofocus />
+        </div>
+        <div id="output" class="output-area"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
 </html>

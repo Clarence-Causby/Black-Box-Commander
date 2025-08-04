@@ -1,0 +1,11 @@
+{
+  "shutdown": "System shutting down...",
+  "reboot": "System rebooting...",
+  "scan": "Running network scan...",
+  "override": "Override protocol engaged.",
+  "status": "All systems functional.",
+  "encrypt": "Encrypting local data vaults...",
+  "decrypt": "Decrypting secure archives...",
+  "launch": "Launching command node Ghost Flame.",
+  "help": "Available commands: shutdown, reboot, scan, override, status, encrypt, decrypt, launch, help"
+}
